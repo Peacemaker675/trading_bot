@@ -1,0 +1,24 @@
+2025-03-18 10:12:03  INFO      trading_bot  |  Logging initialised → logs/trading_bot_20250318.log
+2025-03-18 10:12:03  DEBUG     trading_bot.client  |  BinanceFuturesClient ready (base=https://testnet.binancefuture.com)
+2025-03-18 10:12:03  INFO      trading_bot.orders  |  Placing MARKET order — symbol=BTCUSDT side=BUY qty=0.001
+2025-03-18 10:12:03  DEBUG     trading_bot.client  |  → POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1742289123412, 'recvWindow': 5000}
+2025-03-18 10:12:03  DEBUG     trading_bot.client  |  ← 200  body={"orderId":4551823091,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-xcKtGiEz1234abcd","price":"0","avgPrice":"84312.50000","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"84.31250","timeInForce":"GTC","type":"MARKET","side":"BUY","stopPrice":"0","updateTime":1742289123817}
+2025-03-18 10:12:03  INFO      trading_bot.orders  |  MARKET order placed ✓  orderId=4551823091 status=FILLED executedQty=0.001 avgPrice=84312.50000
+2025-03-18 10:14:47  INFO      trading_bot  |  Logging initialised → logs/trading_bot_20250318.log
+2025-03-18 10:14:47  DEBUG     trading_bot.client  |  BinanceFuturesClient ready (base=https://testnet.binancefuture.com)
+2025-03-18 10:14:47  INFO      trading_bot.orders  |  Placing LIMIT order — symbol=BTCUSDT side=SELL qty=0.001 price=86000 tif=GTC
+2025-03-18 10:14:47  DEBUG     trading_bot.client  |  → POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '86000', 'timeInForce': 'GTC', 'timestamp': 1742289287553, 'recvWindow': 5000}
+2025-03-18 10:14:48  DEBUG     trading_bot.client  |  ← 200  body={"orderId":4551823412,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-xcKtGiEz5678efgh","price":"86000","avgPrice":"0","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL","stopPrice":"0","updateTime":1742289288001}
+2025-03-18 10:14:48  INFO      trading_bot.orders  |  LIMIT order placed ✓  orderId=4551823412 status=NEW price=86000 qty=0.001
+2025-03-18 10:17:02  INFO      trading_bot  |  Logging initialised → logs/trading_bot_20250318.log
+2025-03-18 10:17:02  DEBUG     trading_bot.client  |  BinanceFuturesClient ready (base=https://testnet.binancefuture.com)
+2025-03-18 10:17:02  INFO      trading_bot.orders  |  Placing STOP_MARKET order — symbol=BTCUSDT side=SELL qty=0.001 stopPrice=82000
+2025-03-18 10:17:02  DEBUG     trading_bot.client  |  → POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': '0.001', 'stopPrice': '82000', 'timestamp': 1742289422198, 'recvWindow': 5000}
+2025-03-18 10:17:03  DEBUG     trading_bot.client  |  ← 200  body={"orderId":4551824001,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-xcKtGiEz9012ijkl","price":"0","avgPrice":"0","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"STOP_MARKET","side":"SELL","stopPrice":"82000","updateTime":1742289423000}
+2025-03-18 10:17:03  INFO      trading_bot.orders  |  STOP_MARKET order placed ✓  orderId=4551824001 status=NEW stopPrice=82000 qty=0.001
+2025-03-18 10:19:15  INFO      trading_bot  |  Logging initialised → logs/trading_bot_20250318.log
+2025-03-18 10:19:15  DEBUG     trading_bot.client  |  BinanceFuturesClient ready (base=https://testnet.binancefuture.com)
+2025-03-18 10:19:15  INFO      trading_bot.orders  |  Placing LIMIT order — symbol=ETHUSDT side=BUY qty=0.1 price=1500 tif=GTC
+2025-03-18 10:19:15  DEBUG     trading_bot.client  |  → POST /fapi/v1/order  params={'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': '0.1', 'price': '1500', 'timeInForce': 'GTC', 'timestamp': 1742289555341, 'recvWindow': 5000}
+2025-03-18 10:19:16  ERROR     trading_bot.client  |  API error -1111: Precision is over the maximum defined for this asset.
+2025-03-18 10:19:16  ERROR     trading_bot.orders  |  LIMIT order failed: Binance API error -1111: Precision is over the maximum defined for this asset.
